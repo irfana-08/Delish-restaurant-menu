@@ -1,0 +1,6 @@
+{
+  "name": "Maison Aurelia — Desserts & Pastries Menu",
+  "description": "An artisanal café and patisserie menu featuring cakes, viennoiserie pastries, and chilled desserts with warm linen typography and interactive table ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
